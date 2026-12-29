@@ -25,6 +25,7 @@ st.set_page_config(
 )
 
 
+
 # --------------------------------
 # CUSTOM DESIGN
 # --------------------------------
@@ -32,43 +33,116 @@ st.set_page_config(
 st.markdown("""
 <style>
 
+/* Main background */
 .stApp {
     background-color: #F5F6FC;
 }
 
-.main-title {
-    font-size: 42px;
-    font-weight: 800;
+/* Main text */
+.stApp,
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp li,
+.stApp div {
     color: #29265B;
 }
 
-.subtitle {
-    font-size: 17px;
-    color: #77778F;
+/* Main headings */
+h1, h2, h3, h4 {
+    color: #29265B !important;
+    font-weight: 700 !important;
 }
 
+/* Title */
+.main-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #29265B !important;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 17px;
+    color: #666681 !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #EAE9FA;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #29265B !important;
+}
+
+/* Metric cards */
 div[data-testid="stMetric"] {
     background: white;
     padding: 18px;
     border-radius: 12px;
+    border: 1px solid #E2E0F5;
 }
 
+div[data-testid="stMetric"] label,
+div[data-testid="stMetricValue"] {
+    color: #29265B !important;
+}
+
+/* Buttons */
 .stButton button {
     background-color: #6259D9;
-    color: white;
+    color: white !important;
     border-radius: 8px;
     border: none;
     padding: 10px 20px;
+    font-weight: 600;
 }
 
 .stButton button:hover {
     background-color: #4840AE;
-    color: white;
+    color: white !important;
+}
+
+/* Text input areas */
+.stTextArea textarea,
+.stTextInput input {
+    background-color: white !important;
+    color: #29265B !important;
+    border: 1px solid #D5D2EF;
+    border-radius: 8px;
+}
+
+/* Select boxes */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: white;
+    color: #29265B;
+}
+
+/* File uploader */
+div[data-testid="stFileUploader"] {
+    background-color: white;
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px dashed #AAA4E5;
+}
+
+/* Expander */
+div[data-testid="stExpander"] {
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #E2E0F5;
+}
+
+/* Download buttons */
+.stDownloadButton button {
+    background-color: #29265B;
+    color: white !important;
+    border-radius: 8px;
 }
 
 </style>
 """, unsafe_allow_html=True)
-
 
 # --------------------------------
 # HEADER
