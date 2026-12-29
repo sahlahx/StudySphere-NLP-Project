@@ -190,6 +190,24 @@ hr {
 
 
 # --------------------------------
+# SIDEBAR NAVIGATION
+# --------------------------------
+
+st.sidebar.title("StudySphere")
+st.sidebar.caption("SMART LEARNING PLATFORM")
+
+page = st.sidebar.radio(
+    "Navigation",
+    [
+        "Dashboard",
+        "Smart Summary",
+        "Key Concepts",
+        "Quiz Generator",
+        "Flashcards"
+    ]
+)
+
+# --------------------------------
 # SESSION STATE
 # --------------------------------
 
