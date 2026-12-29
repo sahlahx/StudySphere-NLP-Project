@@ -34,26 +34,24 @@ st.markdown("""
 
 /* Main background */
 .stApp {
-    background-color: #F5F6FC;
+    background-color: #F5F6FC !important;
 }
 
-/* Main text */
-.stApp,
+/* General text */
 .stApp p,
 .stApp label,
-.stApp span,
 .stApp li,
-.stApp div {
+.stApp [data-testid="stMarkdownContainer"] {
     color: #29265B;
 }
 
-/* Main headings */
+/* Headings */
 h1, h2, h3, h4 {
     color: #29265B !important;
     font-weight: 700 !important;
 }
 
-/* Title */
+/* Main title */
 .main-title {
     font-size: 42px;
     font-weight: 800;
@@ -68,7 +66,7 @@ h1, h2, h3, h4 {
 
 /* Sidebar */
 section[data-testid="stSidebar"] {
-    background-color: #EAE9FA;
+    background-color: #EAE9FA !important;
 }
 
 section[data-testid="stSidebar"] * {
@@ -77,7 +75,7 @@ section[data-testid="stSidebar"] * {
 
 /* Metric cards */
 div[data-testid="stMetric"] {
-    background: white;
+    background: white !important;
     padding: 18px;
     border-radius: 12px;
     border: 1px solid #E2E0F5;
@@ -89,50 +87,50 @@ div[data-testid="stMetricValue"] {
 }
 
 /* Buttons */
-.stButton button {
-    background-color: #6259D9;
+.stButton button,
+.stDownloadButton button {
+    background-color: #6259D9 !important;
     color: white !important;
+    border: none !important;
     border-radius: 8px;
-    border: none;
     padding: 10px 20px;
     font-weight: 600;
 }
 
-.stButton button:hover {
-    background-color: #4840AE;
+.stButton button:hover,
+.stDownloadButton button:hover {
+    background-color: #4840AE !important;
     color: white !important;
 }
 
-/* Text input areas */
+/* Text areas and text inputs */
 .stTextArea textarea,
 .stTextInput input {
     background-color: white !important;
     color: #29265B !important;
-    border: 1px solid #D5D2EF;
+    border: 1px solid #D5D2EF !important;
     border-radius: 8px;
 }
 
-/* Select boxes */
+/* Select box */
 .stSelectbox div[data-baseweb="select"] {
-    background-color: white;
-    color: #29265B;
+    background-color: white !important;
+    color: #29265B !important;
 }
-
 
 /* File uploader */
 div[data-testid="stFileUploader"] {
     background-color: white !important;
+    border: 1px dashed #AAA4E5 !important;
     border-radius: 12px;
     padding: 15px;
-    border: 1px dashed #AAA4E5;
 }
 
 div[data-testid="stFileUploader"] section {
-    background-color: #FFFFFF !important;
+    background-color: white !important;
     border: none !important;
 }
 
-div[data-testid="stFileUploader"] section,
 div[data-testid="stFileUploader"] section * {
     color: #29265B !important;
 }
@@ -143,62 +141,52 @@ div[data-testid="stFileUploader"] button {
     border: none !important;
 }
 
-div[data-testid="stFileUploader"] small {
-    color: #77778F !important;
-}
-
-
-/* Expander */
-div[data-testid="stExpander"] {
-    background-color: white;
+/* Get Started message */
+div[data-testid="stAlert"] {
+    background-color: #EAE9FA !important;
+    border: 1px solid #D5D2EF !important;
     border-radius: 10px;
-    border: 1px solid #E2E0F5;
 }
 
-/* Download buttons */
-.stDownloadButton button {
-    background-color: #29265B;
-    color: white !important;
-    border-radius: 8px;
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span {
+    color: #29265B !important;
+}
+
+div[data-testid="stAlert"] svg {
+    color: #6259D9 !important;
+}
+
+/* Expanders */
+div[data-testid="stExpander"] {
+    background-color: white !important;
+    border: 1px solid #E2E0F5;
+    border-radius: 10px;
+}
+
+div[data-testid="stExpander"] summary,
+div[data-testid="stExpander"] summary * {
+    color: #29265B !important;
+}
+
+/* Radio buttons and checkboxes */
+.stRadio label,
+.stCheckbox label {
+    color: #29265B !important;
+}
+
+/* Success, warning and error messages */
+div[data-testid="stAlert"] p {
+    color: #29265B !important;
+}
+
+/* Divider */
+hr {
+    border-color: #D5D2EF !important;
 }
 
 </style>
 """, unsafe_allow_html=True)
-
-# --------------------------------
-# HEADER
-# --------------------------------
-
-st.markdown(
-    '<div class="main-title">📚 StudySphere</div>',
-    unsafe_allow_html=True
-)
-
-st.markdown(
-    '<div class="subtitle">Your AI-powered study companion</div>',
-    unsafe_allow_html=True
-)
-
-st.divider()
-
-
-# --------------------------------
-# SIDEBAR
-# --------------------------------
-
-st.sidebar.title("StudySphere")
-st.sidebar.caption("SMART LEARNING PLATFORM")
-
-page = st.sidebar.radio(
-    "Navigation",
-    [
-        "Dashboard",
-        "Smart Summary",
-        "Key Concepts",
-        "Quiz Generator",
-        "Flashcards"
-    ]
-)
 
 
 # --------------------------------
