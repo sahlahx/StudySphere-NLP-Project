@@ -1,4 +1,3 @@
-
 import streamlit as st
 import fitz
 import nltk
@@ -119,13 +118,35 @@ div[data-testid="stMetricValue"] {
     color: #29265B;
 }
 
+
 /* File uploader */
 div[data-testid="stFileUploader"] {
-    background-color: white;
-    border-radius: 10px;
-    padding: 12px;
+    background-color: white !important;
+    border-radius: 12px;
+    padding: 15px;
     border: 1px dashed #AAA4E5;
 }
+
+div[data-testid="stFileUploader"] section {
+    background-color: #FFFFFF !important;
+    border: none !important;
+}
+
+div[data-testid="stFileUploader"] section,
+div[data-testid="stFileUploader"] section * {
+    color: #29265B !important;
+}
+
+div[data-testid="stFileUploader"] button {
+    background-color: #6259D9 !important;
+    color: white !important;
+    border: none !important;
+}
+
+div[data-testid="stFileUploader"] small {
+    color: #77778F !important;
+}
+
 
 /* Expander */
 div[data-testid="stExpander"] {
